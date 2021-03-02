@@ -1,9 +1,9 @@
 ```json
 {
-    courseIds: [],
-    courses: {},
-    settings: {
-        tabsEnabled: true,
+    "courseIds": [],
+    "courses": {},
+    "settings": {
+        "tabsEnabled": true,
         ....
     }
 }
